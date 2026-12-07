@@ -8,8 +8,8 @@
       "source": {
         "source": "github",
         "repo": "fvadicamo/session-tracker-skill",
-        "ref": "v1.0.0",
-        "sha": "a297ac5399dfc088e5890bbea9f4db004139820a"
+        "ref": "v2.0.0",
+        "sha": "56ee456be6bcb6a60a5aee683c1fd816eaf4f008"
       },
       "description": "Map, classify and navigate Claude Code sessions across nodes, with the stk dispatcher and a SessionStart hook.",
       "category": "productivity"

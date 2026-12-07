@@ -22,7 +22,7 @@ soli su HTTPS
 
 | Plugin | Repo | Tag | Versione del plugin |
 |---|---|---|---|
-| `session-tracker` | [fvadicamo/session-tracker-skill](https://github.com/fvadicamo/session-tracker-skill) | v1.0.0 | 1.0.0 |
+| `session-tracker` | [fvadicamo/session-tracker-skill](https://github.com/fvadicamo/session-tracker-skill) | v2.0.0 | 2.0.0 |
 | `github-workflow` | [fvadicamo/dev-agent-skills, `plugins/github-workflow`](https://github.com/fvadicamo/dev-agent-skills/tree/github-workflow--v1.4.2/plugins/github-workflow) | github-workflow--v1.4.2 | 1.4.2 |
 | `skill-authoring` | [fvadicamo/dev-agent-skills, `plugins/skill-authoring`](https://github.com/fvadicamo/dev-agent-skills/tree/skill-authoring--v1.4.0/plugins/skill-authoring) | skill-authoring--v1.4.0 | 1.4.0 |
 | `guardrails` | [fvadicamo/dev-agent-skills, `plugins/guardrails`](https://github.com/fvadicamo/dev-agent-skills/tree/guardrails--v1.7.6/plugins/guardrails) | guardrails--v1.7.6 | 1.7.6 |
